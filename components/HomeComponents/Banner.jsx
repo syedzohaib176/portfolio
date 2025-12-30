@@ -19,7 +19,7 @@ const Banner = () => {
                                             <Typewriter
                                                 options={{
                                                     strings:
-                                                        ['MERN Stack Developer',
+                                                        ['Full Stack Developer',
                                                             'NexJs Developer'],
                                                     autoStart: true,
                                                     loop: true,

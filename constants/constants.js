@@ -1,10 +1,10 @@
-export const NAME = 'Muhammad Osama Javaid';
+export const NAME = 'Syed Muhammad Zohaib';
 
 export const DESIGNATION = `MERN Stack Developer | Open Source Contributor | Tech Blogger`;
 
 export const DETAILS = {
   Residence: 'Pakistan',
-  City: 'Peshawar',
+  City: 'Lahore',
   Age: '23',
 };
 
@@ -56,8 +56,8 @@ export const TECH_STACK = [
 ];
 
 export const CONTACTS = {
-  EMAIL: 'iosamajavaid@gmail.com',
-  PHONE: '+923159591822',
+  EMAIL: 'muhammadzohaib176@gmail.com',
+  PHONE: '+923148805019',
 };
 export const SOCIAL_LINKS = {
   GITHUB: 'https://github.com/osamajavaid',
